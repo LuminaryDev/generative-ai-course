@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -166,7 +165,6 @@ cython_debug/
 *.iws
 
 # VS Code
-.vscode/
 *.code-workspace
 
 # Security and secrets
@@ -176,9 +174,6 @@ cython_debug/
 *.pfx
 secrets/
 .secrets
-.env.local
-.env.production
-.env.staging
 
 # API Keys and tokens
 config.json
@@ -291,3 +286,4 @@ student-submissions/*/.env
 meeting-notes/*
 !meeting-notes/README.md 
 scripts/*
+config.bat
